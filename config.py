@@ -24,8 +24,9 @@ DUBAI_BBOX   = RIYADH_BBOX    # osm_fetcher imports this name
 DUBAI_CENTER = RIYADH_CENTER  # map_builder imports this name
 
 # ── Brand styling ──────────────────────────────────────────────────────────
-# Panda = Green  |  Danube = Red  |  Al Othaim = Blue
+# Lulu = Orange  |  Panda = Green  |  Danube = Red  |  Al Othaim = Blue
 BRAND_STYLES = {
+    "Lulu":      {"color": "#E65100", "initial": "L"},
     "Panda":     {"color": "#2E7D32", "initial": "P"},
     "Danube":    {"color": "#e53935", "initial": "D"},
     "Al Othaim": {"color": "#1565C0", "initial": "O"},
